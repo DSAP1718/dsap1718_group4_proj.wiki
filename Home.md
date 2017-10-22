@@ -9,10 +9,10 @@ by Generating Mel Frequency Cepstral Coefficients
 
 DSAP1718 Group 4
 
-* [Jan Andrew Camero] ()
-* [Reynal Alolor] ()
-* [Jairus Roben Catacutan] ()
-* [John Edwin Ibe] ()
-* [Redentor Periabras] (https://github.com/redperiabras)
-* [Clint Lennard Santos] ()
-* [Shekiera Ann Soria] ()
+* [Jan Andrew Camero]()
+* [Reynal Alolor]()
+* [Jairus Roben Catacutan]()
+* [John Edwin Ibe]()
+* [Redentor Periabras](https://github.com/redperiabras)
+* [Clint Lennard Santos]()
+* [Shekiera Ann Soria]()
