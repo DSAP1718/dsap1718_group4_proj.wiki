@@ -1,18 +1,16 @@
-<img src="./img/icon.png" align="right" />
+<h1 align="center">
+  <br>
+  <a href="https://github.com/DSAP1718/dsap1718_group4_proj"><img src="./img/sample.jpg"/></a>
+  <br>
+  SPEECH ANALYSIS
+  <br>
+</h1>
 
-# SPEECH ANALYSIS [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
-by Generating Mel Frequency Cepstral Coefficients
+<h4 align="center">by Generating Mel Frequency Cepstrum Coefficients</h4>
+
+<p align="center">
+[Jan Andrew Camero]() · [Reynald Alolor]() · [Jairus Roben Catacutan]() · [John Edwin Ibe]() · [Redentor Periabras](https://github.com/redperiabras) · [Clint Lennard Santos]() · [Shekiera Ann Soria]()
+</p>
+<br>
 
 ## How to Use
-
-## Contributors
-
-DSAP1718 Group 4
-
-* [Jan Andrew Camero]()
-* [Reynal Alolor]()
-* [Jairus Roben Catacutan]()
-* [John Edwin Ibe]()
-* [Redentor Periabras](https://github.com/redperiabras)
-* [Clint Lennard Santos]()
-* [Shekiera Ann Soria]()
