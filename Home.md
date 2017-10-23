@@ -60,7 +60,7 @@ This project describes an approach of speech analysis by implementing the Mel-Sc
 - "Hz" column contains the Filterbank frequencies measured in Hertz
 - "Mel" column contains the Filterbank frequencies converted into Mel
 - "FFT Bin" column contains Filterbank frequencies that are rounded to the nearest FFT bin.
-- NEXT button will direct the simulation to "Mel Filterbank" sheet.
+- NEXT button will direct the simulation to "Filterbank Energy" sheet.
 
 ![5_2](./img/5_2.PNG)
 <br>
