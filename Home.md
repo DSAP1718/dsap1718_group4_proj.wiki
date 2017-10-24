@@ -21,7 +21,7 @@ This project describes an approach of speech analysis by implementing the Mel-Sc
 </p>
 
 ## Overview
-<p>In signal processing, the mel-frequency cepstrum (MFC) is a representation of the short-term power spectrum of a sound. This feature extraction method that was first mentioned by Bridle and Brown in 1974 and is based on experiments of the human misconception of words.</p>
+<p>In signal processing, the mel-frequency cepstrum (MFC) is a representation of the short-term power spectrum of a sound. This feature extraction method that was first mentioned by Bridle and Brown in 1974 is based on experiments of the human misconception of words.</p>
 <p>The ideal objective of implementing MFCC is to extract a feature vector containing all information about the linguistic message, in this case, the MFCC is expected to mimic some parts of the human speech production and speech perception. Moreover, the MFCC mimics the logarithmic perception of loudness and pitch of human auditory system and tries to eliminate speaker dependent characteristics by excluding the fundamental frequency and their harmonics. </p>
 
 ## How to Use
